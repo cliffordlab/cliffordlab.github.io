@@ -59,7 +59,7 @@ Global visibility and community leadership through deep involvement with the Phy
 Dedicated mentorship toward independent academic faculty or senior industry R&D careers.
 
 **To Apply**
-Please submit the following materials in a single email to cliffordlab at jhh dot edu with the subject line "Application: ML/Signal Processing Postdoc - [Your Full Name]":
+Please submit the following materials in a single email to cliffordlab at jhu dot edu with the subject line "Application: ML/Signal Processing Postdoc - [Your Full Name]":
 
 A detailed Curriculum Vitae (CV) including a full list of publications and open-source contributions.
 
