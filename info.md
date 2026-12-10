@@ -4,15 +4,13 @@ title: Info
 permalink: /info
 ---
 
-## Contacting BMI
+## Contacting the lab
 
-If you wish to get in touch with Prof. Clifford please email him
-(`gari AT gatech.edu`) and CC
-the BMI admin (`bmi-admin AT emory.edu`) who will help arrange a meeting.
+If you wish to get in touch with Prof. Clifford, please email `cliffordlab AT jhu DOT edu`.
 
 ## Onboarding
 
-This post outlines what to do, and how, when you join the lab.
+This page outlines what to do and how after you join the lab.
 
 1.  [Joining the lab](#joining-the-lab)
 2.  [Access to Building](#access-to-building)
@@ -32,9 +30,9 @@ If you are a student or postdoc interested in joining the Clifford Lab:
 2.  Read Gari's [ethics and
     expectations](/ethics).
 3.  Send your CV, transcripts, funding situation, and research interests
-    to Gari (`gari AT gatech.edu`).
-4.  If you are already at Emory or GT and want to request a 30-min chat,
-    email the admin (`bmi-admin AT emory.edu`) who will help arrange a meeting.
+    to Gari (`cliffordlab AT jhu DOT edu`).
+4.  If you are already at Hopkins and want to request a 30-min chat,
+    email (`cliffordlab AT jhu DOT edu`) to request a meeting. Provide as many materials as possible.
 
 ## Access to building
 
@@ -54,44 +52,17 @@ add your info.
 ## Listserv
 
 Go to our [Google Group](https://groups.google.com/d/forum/cliffordgroup)
-and request access. This is how Gari or the BMI administration contacts all
-of us.
+and request access. This is how Gari or his admin team contacts all of the group.
 
-## Slack
+## Calendars
 
-Most of our group communicates in [Slack](http://slack.com). Ask anyone
-in the lab to invite you to the team.
-
-## BMI student listserv
-
-Join the listserv for the Department of Biomedical Informatics.
-
-Navigate to [listserv.cc.emory.edu](http://listserv.cc.emory.edu) and
-log in.
-
-Under "unlisted lists", search for `cci-students`.
-
-Select that listserv and click subscribe.
-
-## Journal Club
-
-Students and postdocs attend and present at our journal club.
-
-Check out the [website](http://nematilab.info/bmijc/), which also
-explains how to sign up to present.
-
-*NOTE: this is currently paused.*
-
-## Google Calendars
-
-We have several Google calendars:
+We have several  calendars:
 
 1.  The `Clifford Lab` calendar
     lists lab members' holidays/absences, key group meetings, and social
-    events. Ask Gari Clifford for access.
-2.  The `BMI Talks` calendar
-    lists departmental talks, seminars, etc. Ask Barbara Birt for
-    access.
+    events. Ask Dorothea (and cc Gari).
+2.  BME calendar
+    lists departmental talks, seminars, etc. 
 
 ## Workflow
 
@@ -101,27 +72,26 @@ We've developed some standard ways to store code, data, and information:
     <https://github.com/cliffordlab/>. Default license is BSD.
 -   **Documentation of code** - Learn Markdown and write good README
     files in your GitHub project repo.
--   **Lab diary** - Google Docs, shared with Gari.
--   **Original data** - `beast:/data/...`
-    (this is not something you usually create) ...
-    it will soon be mirrored in a synchronised way to a mounted drive on
-    the cluster.
--   **Processed data you generate but is not the original data** - your
-    home directory on any BMI machine. This is also mirrored on a
-    mounted drive on the cluster. If it's on your laptop, then use Box
-    or OneDrive to back it up if you have to. Make sure your machine is
-    encrypted. The key point here is that no-one but you should have
+-   **Lab diary** - Google Docs, shared with Gari. No PHI!
+-   **Manuscripts, thesis, etc.** - use [Overleaf](https://overleaf.com)
+    and share with Gari. You can use [Git to work
+    offline](https://www.overleaf.com/blog/195-new-collaborate-online-and-offline-with-overleaf-and-git-beta),
+    but merging and resolving conflicts is then your job.
+-   **References and papers** - use a bibtex manager and insert PDFs of papers
+    and comments on papers and share with the project team.
+-   **Original data** - on SAFESTOR, Discovery or Skipjack clusters.
+-   **Processed data you generate but is not the original data** - 
+    The key point here is that no one but you should have
     access to this processed data - partially because it may contain
     PHI, but also because it must be fully reproducible by your code
     applied to the fixed original data. When you share copies of the
     data that have been transformed, filtered, or altered in some way,
     the research ceases to be replicable and scientific repeatability is
-    lost. Your research becomes useless and the next person will have to
+    lost. Your research becomes useless, and the next person will have to
     do it all from scratch. This happens often and is a constant source
     of frustration to everyone.
--   **Manuscripts, thesis, etc.** - use [Overleaf](https://overleaf.com)
-    and share with Gari. You can use [Git to work
-    offline](https://www.overleaf.com/blog/195-new-collaborate-online-and-offline-with-overleaf-and-git-beta),
-    but merging and resolving conflicts is then your job.
--   **References and papers** - use Mendeley and insert PDFs of papers
-    and comments on papers and share with the project team.
+-   **Local data** - This isn't a thing - no data sits on your
+    laptop unless it's completely de-identified, and even then, there's
+    not much point in having anything beyond demo files on a laptop.
+-   **Encryption** - Make sure your laptop or desktop is encrypted and isn't
+    synchronizing research data to an external cloud.
