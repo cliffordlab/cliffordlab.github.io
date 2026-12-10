@@ -6,7 +6,7 @@ layout: home
 title: Home
 ---
 
-# The Clifford Lab at Emory University & Georgia Tech
+# The Clifford Lab at Johns Hopkins University
 
 <br>
 <img src="home_banner.png" style="max-width: 100%; max-height: 100vh; display: block; margin-left: auto; margin-right: auto;">
@@ -22,6 +22,6 @@ Our aim is to improve access to healthcare while reducing costs and energy consu
 
 Our research and application domains span cardiology, critical care, global health, maternal-child health, digital psychiatry & neurology, and sleep & circadian rhythms. We have a strong focus on resource-limited settings and under-represented populations. You can find out more about specific projects/topics of interest <a href="https://gdclifford.info/research">here</a>. 
 
-We also run the <a href="https://moody-challenge.physionet.org/about/">George B. Moody PhysioNet Challenges</a>, a series of open data science competitions, held annually since 2000, that aim to catalyze new open access benchmark health databases, and novel solutions to existing problems in healthcare and physiology. 
+We also run the <a href="https://moody-challenge.physionet.org/about/">George B. Moody PhysioNet Challenges</a>, a series of open data science competitions, held annually since 2000, that aim to catalyze new open-access benchmark health databases and novel solutions to existing problems in healthcare and physiology. 
 
 
